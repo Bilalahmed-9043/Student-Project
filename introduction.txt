@@ -1,0 +1,6 @@
+Name: Your Name
+Program: BSCS
+University: Your University
+
+I am a computer science student interested
+in programming and web development.
