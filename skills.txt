@@ -5,3 +5,4 @@ My Skills:
 3. JavaScript
 4. C Programming
 5. Git and GitHub
+6. Problem Solving
